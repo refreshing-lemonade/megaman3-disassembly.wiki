@@ -1,4 +1,4 @@
-| OAM ID | Description |
+| Animation ID | Description |
 | --- | ---- |
 | $00 | |
 | $01 | Mega Man idling |
