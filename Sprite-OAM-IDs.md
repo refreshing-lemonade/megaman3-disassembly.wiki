@@ -67,10 +67,10 @@
 | $40 | |
 | $41 | |
 | $42 | |
-| $43 | |
-| $44 | |
-| $45 | |
-| $46 | |
+| $43 | Returning Monking idling on ground |
+| $44 | Returning Monking swinging |
+| $45 | Returning Monking jumping up / falling |
+| $46 | Returning Monking lunging at player |
 | $47 | |
 | $48 | |
 | $49 | |
