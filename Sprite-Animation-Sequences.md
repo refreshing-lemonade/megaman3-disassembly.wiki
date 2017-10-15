@@ -6,7 +6,7 @@
 | $03 | Mega Man shooting Shadow Blade |
 | $04 | Mega Man walking |
 | $05 | Mega Man walking & shooting |
-| $06 | |
+| $06 | Mega Man throwing Shadow Blade* |
 | $07 | Mega Man jumping |
 | $08 | Mega Man jumping & shooting |
 | $09 | Mega Man jumping & shooting Shadow Blade |
@@ -14,24 +14,24 @@
 | $0B | Mega Man shooting from ladder |
 | $0C | Mega Man shooting Shadow Blade from ladder |
 | $0D | Mega Man stopping |
-| $0E | |
-| $0F | |
+| $0E | Mega Man shooting* |
+| $0F | Mega Man throwing Shadow Blade* |
 | $10 | Mega Man sliding |
-| $11 | |
-| $12 | |
+| $11 | Mega Man taking damage |
+| $12 | Mega Man "dust" from taking damage |
 | $13 | Mega Man teleporting in |
-| $14 | |
-| $15 | |
-| $16 | |
-| $17 | |
+| $14 | Mega Man reaching the top of a ladder |
+| $15 | Mega Man shooting from ladder* |
+| $16 | Mega Man shooting Shadow Blade from ladder* |
+| $17 | Dust sprite from Mega Man sliding |
 | $18 | Buster shot |
 | $19 | |
 | $1A | |
 | $1B | |
-| $1C | |
-| $1D | |
-| $1E | |
-| $1F | |
+| $1C | Met waking up |
+| $1D | Met walking |
+| $1E | Met hiding |
+| $1F | Met flying |
 | $20 | |
 | $21 | |
 | $22 | |
