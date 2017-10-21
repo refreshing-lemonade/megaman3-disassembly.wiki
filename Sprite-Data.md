@@ -4,15 +4,15 @@
 | $01 | $1C85C9 | 0x385D9 | Buster & Needle Cannon shot                   | - |
 | $02 | $1C8AFB | 0x38B0B | Dada                                          | $00 |
 | $03 | $1C8B58 | 0x38B68 | Potton                                        | $01 |
-| $04 | $1C8BDE | 0x38BEE |                                               | - |
+| $04 | $1C8BDE | 0x38BEE | Potton head (dropped)                         | - |
 | $05 | $1C9DB4 | 0x39DC4 | New Shotman                                   | $02 |
 | $06 | $1C8BFD | 0x38C0D | Hammer Joe                                    | $03 |
 | $07 | $1DB47C | 0x3B48C | Peterchy                                      | $36 |
 | $08 | $1C8CD3 | 0x38CE3 | Bubukan                                       | $04 |
-| $09 | $1C8DC8 | 0x38DD8 |                                               | - |
+| $09 | $1C8DC8 | 0x38DD8 | Bubukan pole                                  | - |
 | $0A | $1C8E14 | 0x38E24 | Bomb Flier                                    | $06 |
-| $0B | $1C9F49 | 0x39F59 |                                               | - |
-| $0C | $1C9F12 | 0x39F22 |                                               | - |
+| $0B | $1C9F49 | 0x39F59 | Thrown Junk Block?                             | - |
+| $0C | $1C9F12 | 0x39F22 | New Shotman arc shot                          | - |
 | $0D | $1C96C5 | 0x396D5 | Yambow                                        | $08 |
 | $0E | $1C9783 | 0x39793 | Met                                           | $09 |
 | $0F | $1C9885 | 0x39895 |                                               | - |
@@ -25,11 +25,11 @@
 | $16 | $1C8DCB | 0x38DDB | Jamacy                                        | $15 |
 | $17 | $1C90E2 | 0x390F2 | Enemy $0C                                     | $0C |
 | $18 | $1C90E2 | 0x390F2 | Enemy $0D                                     | $0D |
-| $19 | $1DA960 | 0x3A970 |                                               | - |
+| $19 | $1DA960 | 0x3A970 | Explosion                                     | - |
 | $1A | $1C9ABB | 0x39ACB | Mag Fly                                       | $0F |
-| $1B | $1C85C9 | 0x385D9 |                                               | - |
+| $1B | $1C85C9 | 0x385D9 | Protoman Bullet                               | - |
 | $1C | $1C85C8 | 0x385D8 |                                               | - |
-| $1D | $1DAAE0 | 0x3AAF0 |                                               | - |
+| $1D | $1DAAE0 | 0x3AAF0 | Bomber Pepe egg                               | - |
 | $1E | $1DA66B | 0x3A67B | Gyoraibo                                      | $0E |
 | $1F | $1C9B44 | 0x39B54 | Junk Golem                                    | $11 |
 | $20 | $1C9C56 | 0x39C66 | Pickelman Bull                                | $12 |
@@ -69,7 +69,7 @@
 | $42 | $1DB156 | 0x3B166 | Top (enemy projectile)                        | - |
 | $43 | $1C9885 | 0x39895 | Pole                                          | $32 |
 | $44 | $1DB8F7 | 0x3B907 |                                               | - |
-| $45 | $1DA735 | 0x3A745 |                                               | - |
+| $45 | $1DA735 | 0x3A745 | Gyoraibo missile                              | - |
 | $46 | $1DA93F | 0x3A94F |                                               | - |
 | $47 | $1DB07F | 0x3B08F | Komasaburo                                    | $62 |
 | $48 | $1DA960 | 0x3A970 |                                               | - |
@@ -141,8 +141,8 @@
 | $8A | $1DBBBE | 0x3BBCE | Tama (Body 1)                                 | $73 |
 | $8B | $1DBCA7 | 0x3BCB7 |                                               | - |
 | $8C | $1DBCA8 | 0x3BCB8 | Tama (Body 2)                                 | $76 |
-| $8D | $1DBD65 | 0x3BD75 |                                               | - |
-| $8E | $1DBD95 | 0x3BDA5 |                                               | - |
+| $8D | $1DBD65 | 0x3BD75 | Yarn Ball                                     | - |
+| $8E | $1DBD95 | 0x3BDA5 | Fleas                                         | - |
 | $8F | $1DBB34 | 0x3BB44 |                                               | - |
 | $90 | $1DB6E8 | 0x3B6F8 | Doc Flash Man (Intro)                         | $68 |
 | $91 | $1DB6E8 | 0x3B6F8 | Doc Bubble Man (Intro)                        | $69 |
