@@ -54,7 +54,7 @@
 | $33 | $1DB2FE | 0x3B30E | Needle Press                                  | $22 (Up), $23 (Down) |
 | $34 | $1DB4C4 | 0x3B4D4 | Walking Bomb                                  | $37 |
 | $35 | $1DB352 | 0x3B362 | Elec'n                                        | $24 |
-| $36 | $1C9885 | 0x39895 |                                               | - |
+| $36 | $1C9885 | 0x39895 | Hari Harry needles                            | - |
 | $37 | $1DB1BD | 0x3B1CD | Mechakkero                                    | $26 |
 | $38 | $1DB23E | 0x3B24E | Top Platform                                  | $27 |
 | $39 | $1DA960 | 0x3A970 | -                                             | $28 |
