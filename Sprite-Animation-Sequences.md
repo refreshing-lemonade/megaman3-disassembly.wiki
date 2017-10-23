@@ -72,8 +72,8 @@
 | $45 | Returning Monking jumping up / falling |
 | $46 | Returning Monking lunging at player |
 | $47 | |
-| $48 | |
-| $49 | |
+| $48 | Bomb Flier Transformation
+| $49 | Bomb Flier missile phase
 | $4A | |
 | $4B | |
 | $4C | Parasyu idle |
