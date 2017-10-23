@@ -38,9 +38,9 @@
 | $23 | |
 | $24 | |
 | $25 | |
-| $26 | |
-| $27 | |
-| $28 | |
+| $26 | Hammer Joe swimging |
+| $27 | Hammer Joe throwing |
+| $28 | Hammer Joe's thrown hammer |
 | $29 | |
 | $2A | |
 | $2B | |
