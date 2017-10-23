@@ -53,7 +53,7 @@
 | $32 | |
 | $33 | |
 | $34 | |
-| $35 | |
+| $35 | Honeycomb |
 | $36 | |
 | $37 | |
 | $38 | |
@@ -65,7 +65,7 @@
 | $3E | |
 | $3F | |
 | $40 | |
-| $41 | |
+| $41 | Chibee |
 | $42 | |
 | $43 | Returning Monking idling on ground |
 | $44 | Returning Monking swinging |
