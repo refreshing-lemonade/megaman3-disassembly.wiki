@@ -49,7 +49,7 @@
 | $2E | |
 | $2F | |
 | $30 | |
-| $31 | |
+| $31 | Metdozer |
 | $32 | |
 | $33 | |
 | $34 | |
@@ -76,11 +76,11 @@
 | $49 | |
 | $4A | |
 | $4B | |
-| $4C | |
-| $4D | |
+| $4C | Parasyu idle |
+| $4D | Parasyu opening |
 | $4E | |
 | $4F | |
-| $50 | |
+| $50 | Peterchy (eyeball) walking |
 | $51 | |
 | $52 | |
 | $53 | |
@@ -113,24 +113,24 @@
 | $6E | |
 | $6F | |
 | $70 | |
-| $71 | |
+| $71 | Explosion bubble despawning |
 | $72 | |
-| $73 | |
-| $74 | |
+| $73 | Large plasma shot |
+| $74 | Yambow (dragonfly) |
 | $75 | |
 | $76 | |
 | $77 | |
 | $78 | |
 | $79 | |
-| $7A | |
+| $7A | Explosion bubble pulsing |
 | $7B | |
 | $7C | |
 | $7D | |
 | $7E | |
 | $7F | |
-| $80 | |
+| $80 | Nitron flame |
 | $81 | |
-| $82 | |
+| $82 | Needle Press (ground)
 | $83 | |
 | $84 | |
 | $85 | |
@@ -145,15 +145,15 @@
 | $8E | |
 | $8F | |
 | $90 | |
-| $91 | |
+| $91 | Top Platform |
 | $92 | |
 | $93 | |
 | $94 | |
-| $95 | |
-| $96 | |
+| $95 | Penpen Maker Handle turning |
+| $96 | Needle Press (ceiling) |
 | $97 | Magnet Missile shot |
-| $98 | |
-| $99 | |
+| $98 | Top Platform (2) |
+| $99 | Mega Man teleport landing |
 | $9A | |
 | $9B | |
 | $9C | Spark Shock shot |
@@ -164,16 +164,16 @@
 | $A1 | |
 | $A2 | Needle Cannon shot |
 | $A3 | Top Spin Mega Man |
-| $A4 | |
+| $A4 | Red Platform opening
 | $A5 | Search Snake shot |
 | $A6 | |
 | $A7 | |
 | $A8 | |
-| $A9 | |
-| $AA | |
-| $AB | |
-| $AC | Hard Knuckle shot |
-| $AD | |
+| $A9 | Mega Man firing Hard Knuckle (ground) |
+| $AA | Mega Man firing Hard Knuckle (ground) |
+| $AB | Mega Man firing Hard Knuckle (air) |
+| $AC | Hard Knuckle shot (small) |
+| $AD | Mega Man firing Hard Knuckle (ladder) |
 | $AE | |
 | $AF | |
 | $B0 | |
@@ -194,11 +194,11 @@
 | $BF | |
 | $C0 | |
 | $C1 | |
-| $C2 | |
-| $C3 | |
-| $C4 | |
-| $C5 | |
-| $C6 | |
+| $C2 | Giant Springer Bouncing |
+| $C3 | Electric Gabyoall (idle) |
+| $C4 | Electric Gabyoall (flashing) |
+| $C5 | Electric Gabyoall (zapping) |
+| $C6 | Komasaburo (idling) |
 | $C7 | |
 | $C8 | |
 | $C9 | |
@@ -214,45 +214,45 @@
 | $D3 | |
 | $D4 | |
 | $D5 | |
-| $D6 | |
+| $D6 | Komasaburo (opening) |
 | $D7 | |
-| $D8 | |
-| $D9 | |
-| $DA | |
-| $DB | |
-| $DC | |
-| $DD | |
+| $D8 | Rush Coil (spring deployed) |
+| $D9 | Rush Marine Transformation |
+| $DA | Rush Marine Transformation |
+| $DB | Rush Marine Transformation |
+| $DC | Rush Marine Transformation |
+| $DD | Rush Marine Transformation |
 | $DE | |
-| $DF | |
-| $E0 | |
-| $E1 | |
-| $E2 | |
-| $E3 | |
-| $E4 | |
-| $E5 | |
-| $E6 | |
-| $E7 | |
-| $E8 | |
-| $E9 | |
-| $EA | |
-| $EB | |
-| $EC | |
-| $ED | |
-| $EE | |
-| $EF | |
-| $F0 | |
-| $F1 | |
-| $F2 | |
-| $F3 | |
-| $F4 | |
-| $F5 | |
-| $F6 | |
-| $F7 | |
-| $F8 | |
-| $F9 | |
-| $FA | |
-| $FB | |
-| $FC | |
-| $FD | |
-| $FE | |
+| $DF | Electric Gabyoall Wide (idle) |
+| $E0 | Electric Gabyoall Wide (idle) |
+| $E1 | Electric Gabyoall Wide (idle) |
+| $E2 | Komasaburo Small Top spinning |
+| $E3 | Large Health |
+| $E4 | Large Health |
+| $E5 | Large Health |
+| $E6 | Large Health |
+| $E7 | Large Health |
+| $E8 | Large Health |
+| $E9 | Large Health |
+| $EA | Large Health |
+| $EB | Large Health |
+| $EC | Large Health |
+| $ED | Large Health |
+| $EE | Large Health |
+| $EF | Large Health |
+| $F0 | Large Health |
+| $F1 | Large Health |
+| $F2 | Large Health |
+| $F3 | Large Health |
+| $F4 | Large Health |
+| $F5 | Large Health |
+| $F6 | Large Health |
+| $F7 | Large Health |
+| $F8 | Large Health |
+| $F9 | Large Health |
+| $FA | Small Health |
+| $FB | Large Weapon |
+| $FC | Small Weapon |
+| $FD | Energy Tank |
+| $FE | Extra Life |
 | $FF | |
